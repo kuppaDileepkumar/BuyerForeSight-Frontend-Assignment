@@ -1,38 +1,111 @@
+/* 🌍 Global Styles */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+}
+
 .App {
+  padding: 20px;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* 🔍 Search Input */
+input {
+  padding: 10px;
+  width: 300px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+input:focus {
+  border-color: #007bff;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+/* 📊 Table Styling */
+table {
+  width: 80%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Table Header */
+thead {
+  background-color: #007bff;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+th {
+  padding: 12px;
+  cursor: pointer;
+  text-transform: uppercase;
+  font-size: 14px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+th:hover {
+  background-color: #0056b3;
+}
+
+/* Table Rows */
+td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+/* Hover effect */
+tbody tr:hover {
+  background-color: #f1f5ff;
+  transition: 0.2s;
+}
+
+/* 🎯 Clickable row */
+tbody tr {
+  cursor: pointer;
+}
+
+/* 🔘 Back Button */
+button {
+  padding: 8px 14px;
+  margin-bottom: 20px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* 📄 Detail Page */
+h1 {
+  margin-bottom: 10px;
+}
+
+p {
+  margin: 6px 0;
+  font-size: 15px;
+}
+
+/* 📦 Card Style for Detail Page */
+div > h1,
+div > p,
+div > h3 {
+  text-align: left;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Section headings */
+h3 {
+  margin-top: 20px;
+  color: #333;
 }
